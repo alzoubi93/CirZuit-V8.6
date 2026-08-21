@@ -1,0 +1,8 @@
+{
+  "name": "CirZuit",
+  "description": "An advanced electronic circuit schematic editor and PCB designer with offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
